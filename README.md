@@ -6,11 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=680&height=50&lines=Hi%2C+I'm+Fadilah!+%F0%9F%91%8B;Data+Science+Student+%F0%9F%93%8A;Turning+messy+data+into+insights;Tough+on+messy+data%2C+soft+on+cats+%F0%9F%90%B1;Strong+mind%2C+soft+paw+%F0%9F%92%9C" alt="typing" />
 </a>
 
-```
-  /\_/\      ＼ MIAW >///< ／
- ( o.o )    
-  > ^ <     七転び八起き
-```
+<h3 align="center">ฅ^•ﻌ•^ฅ &nbsp; MIAW &gt;///&lt; &nbsp; ฅ^•ﻌ•^ฅ</h3>
+
+<p align="center"><i>七転び八起き · Fall seven times, stand up eight</i></p>
 
 <img src="https://komarev.com/ghpvc/?username=Fazqyyy&label=VISITORS&color=7C3AED&style=for-the-badge&labelColor=0d1117" alt="views" />
 <img src="https://img.shields.io/github/followers/Fazqyyy?style=for-the-badge&logo=github&color=A855F7&labelColor=0d1117" alt="followers" />
@@ -38,7 +36,7 @@
 
 <br/>
 
-- 🔭 **Sedang mengerjakan:** *(isi proyek data kamu)*
+- 🔭 **Sedang mengerjakan:** *EDA*
 - 🌱 **Sedang belajar:** Python, SQL, Statistika, Machine Learning, Data Visualization, 日本語
 - 🤝 **Terbuka untuk kolaborasi:** Proyek analisis data, Kaggle, dan machine learning
 - 🐱 **Fun fact:** Bisa merapikan dataset berantakan, tapi tetap luluh sama kucing
@@ -64,6 +62,22 @@ R                 █████░░░░░  50%
 
 </div>
 
+<br/>
+
+## 🗺️ Quest Log
+
+> Petualangan data baru dimulai! Proyek pertamaku sedang dalam perjalanan 🚀
+
+- [x] 🐍 Kuasai dasar Python untuk data
+- [ ] 🗃️ Belajar SQL untuk query dan analisis data
+- [x] 🧹 Latihan data cleaning dan EDA dengan Pandas
+- [x] 📊 Bikin visualisasi data yang rapi dan menarik
+- [ ] 🤖 Bangun model machine learning pertama
+- [ ] 🏆 Publish proyek pertama di GitHub dan ikut kompetisi Kaggle
+
+<sub>Centang kotak di atas (ganti `[ ]` jadi `[x]`) setiap kali satu quest selesai.</sub>
+
+<br/>
 
 ## 📊 Battle Stats
 
@@ -96,7 +110,7 @@ OPSIONAL: hapus tanda komentar ini setelah GitHub Action snake.yml berhasil jala
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/FADILAH AL ZIDNY">
+<a href="https://www.linkedin.com/in/fadilah-al-zidny-2a9a27433/">
   <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:fadilahzidny934@gmail.com">
