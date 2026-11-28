@@ -36,7 +36,7 @@
 
 <br/>
 
-- 🔭 **Sedang mengerjakan:** *(isi proyek data kamu)*
+- 🔭 **Sedang mengerjakan:** *EDA*
 - 🌱 **Sedang belajar:** Python, SQL, Statistika, Machine Learning, Data Visualization, 日本語
 - 🤝 **Terbuka untuk kolaborasi:** Proyek analisis data, Kaggle, dan machine learning
 - 🐱 **Fun fact:** Bisa merapikan dataset berantakan, tapi tetap luluh sama kucing
@@ -68,10 +68,10 @@ R                 █████░░░░░  50%
 
 > Petualangan data baru dimulai! Proyek pertamaku sedang dalam perjalanan 🚀
 
-- [ ] 🐍 Kuasai dasar Python untuk data
+- [x] 🐍 Kuasai dasar Python untuk data
 - [ ] 🗃️ Belajar SQL untuk query dan analisis data
-- [ ] 🧹 Latihan data cleaning dan EDA dengan Pandas
-- [ ] 📊 Bikin visualisasi data yang rapi dan menarik
+- [x] 🧹 Latihan data cleaning dan EDA dengan Pandas
+- [x] 📊 Bikin visualisasi data yang rapi dan menarik
 - [ ] 🤖 Bangun model machine learning pertama
 - [ ] 🏆 Publish proyek pertama di GitHub dan ikut kompetisi Kaggle
 
