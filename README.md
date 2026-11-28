@@ -90,10 +90,6 @@ R                 █████░░░░░  50%
 
 <img src="https://streak-stats.demolab.com?user=Fazqyyy&background=0D1117&border=7C3AED&stroke=7C3AED&ring=A855F7&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A855F7&sideLabels=E5E7EB&dates=9CA3AF&border_radius=16" alt="streak" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fazqyyy&custom_title=Contribution%20Graph&bg_color=0d1117&color=A855F7&line=7C3AED&point=22D3EE&area=true&area_color=7C3AED&hide_border=true" width="100%" alt="activity graph" />
-
 </div>
 
 <!--
